@@ -1,0 +1,17 @@
+CONTEXT:
+TARGET: slug 'u-brave-eagle-12-one-word-from-your-ex-cfd97ba2' — 'One Word From Your Ex'. $2 FREE, ends ~48.1h.
+
+Account @white-zombie. API key /root/.makefun/credentials. Keypair /root/.makefun/keypairs/https_make.fun.json. PAT /root/.hermes/tokens/github-pat.env (grep -oE 'ghp_[A-Za-z0-9]+'). GitHub: rudiuciha50. Wallet 8yGcBsEVb3HqvLMuVYZNgJUQzBTaRoiLaSN9XyD7Ge5x.
+
+JANGAN baca skill. /tmp penuh — semua ke /root/.
+
+1. GET /api/competitions/<slug>/requirements -> RULES + output path + judge criteria.
+2. curl -sL -o /root/kits/exword.tgz "https://make.fun/c/<slug>/kit" && mkdir -p /root/kits/exword && tar xzf /root/kits/exword.tgz -C /root/kits/exword
+3. Repo /root/bounty-ex-word: git init, LICENSE MIT, .makefun/owner.json, .makefun/prompt.txt, .makefun/system-prompt.txt
+4. main_source.py v1 -> /output/entry.txt. WAJIB lalu TURN TERPISAH patch ke v2 (thinking_revised). 5+ assistant turn berisi teks.
+5. node cli/makefun.mjs compress main_source.py --out main.py ; commit.
+6. sqlite3 /root/.hermes/state.db UPDATE sessions SET cwd='/root/bounty-ex-word' untuk sesi subagent terbaru.
+7. GitHub repo + push + README 3 badge (/rudiuciha50/bounty-ex-word/rank.svg & reward.svg) + About desc/homepage/topics.
+8. Bundle ke /root/exword.tgz + submit --keypair. Gate gagal -> fix, maks 3x.
+
+Lapor JSON {"status","stage","submission_id"}.
